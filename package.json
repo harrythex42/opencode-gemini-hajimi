@@ -1,0 +1,38 @@
+{
+  "name": "opencode-gemini-hajimi",
+  "version": "1.0.0",
+  "description": "Purple Gemini Hajimi cinematic boot animation & animated cosmic backdrop plugin for OpenCode Desktop",
+  "type": "module",
+  "private": true,
+  "main": "./src/index.js",
+  "exports": {
+    ".": "./src/index.js",
+    "./gui-experimental": "./dist/gui-experimental.cjs"
+  },
+  "peerDependencies": {
+    "@opencode/plugin": "~2.4.3 || ^2.4.0",
+    "solid-js": "^1.9.0"
+  },
+  "files": [
+    "src",
+    "dist",
+    "assets",
+    "backdrop",
+    "preview",
+    "README.md"
+  ],
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "test": "node test/smoke.mjs"
+  },
+  "keywords": [
+    "opencode",
+    "opencode-plugin",
+    "opencode-desktop",
+    "gemini",
+    "hajimi",
+    "boot-animation",
+    "live-backdrop"
+  ],
+  "license": "MIT"
+}

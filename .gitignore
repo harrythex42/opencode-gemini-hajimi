@@ -1,0 +1,6 @@
+node_modules/
+.DS_Store
+# 私人：任务单、配置备份、草稿不公开
+docs/tasks/
+*.backup
+assets/drafts/
